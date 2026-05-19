@@ -1,0 +1,671 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.navbar {
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #666;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background: #2e5bff;
+    color: white;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    border: none;
+    background: transparent;
+    color: #111;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    white-space: nowrap;
+}
+
+.dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.dropbtn:hover {
+    background: #2e5bff;
+    color: white;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 170px;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    display: none;
+    z-index: 1000;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 16px 20px;
+    color: #111;
+    text-decoration: none;
+    font-weight: 600;
+    background: white;
+}
+
+.dropdown-menu a:hover {
+    background: #f3f3f3;
+    color: #111;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.search-section {
+    background: #eee;
+    padding: 30px 0 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box {
+    width: 70%;
+    background: white;
+    border: 2px solid #6c63ff;
+    border-radius: 4px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+.search-box i {
+    color: #666;
+    font-size: 20px;
+}
+
+.hero {
+    width: 100%;
+    height: 360px;
+    background: url('https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1470&auto=format&fit=crop') center/cover no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+.overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: flex-end;
+    padding: 40px 70px;
+}
+
+.hero-content {
+    color: white;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.uni-logo {
+    width: 75px;
+    height: 75px;
+    background: white;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.uni-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-text h1 {
+    font-size: 22px;
+    line-height: 1.5;
+    max-width: 700px;
+}
+
+.verified {
+    color: #00b7ff;
+    margin-left: 5px;
+}
+
+.tabs {
+    background: white;
+    padding: 0 50px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabs ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    overflow-x: auto;
+}
+
+.tabs ul li {
+    padding: 22px 0;
+    cursor: pointer;
+    font-weight: 600;
+    position: relative;
+    white-space: nowrap;
+}
+
+.tabs ul li.active-tab::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #6c63ff;
+}
+
+.bottom-btns {
+    background: white;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    border: 1px solid #ccc;
+    padding: 12px 28px;
+    border-radius: 30px;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #f2f2f2;
+}
+
+.btn i {
+    color: #18c964;
+}
+
+.about-faq-section {
+    width: 100%;
+    padding: 40px 30px;
+    background: #f5f5f5;
+
+    display: grid;
+    grid-template-columns: 2fr 1.2fr;
+    gap: 25px;
+}
+
+.about-box,
+.faq-box {
+    background: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+}
+
+.about-box h2,
+.faq-box h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about-box h2 i,
+.faq-box h2 i {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.about-banner {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.about-box p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.about-box a,
+.faq-box a {
+    color: blue;
+    font-weight: bold;
+}
+
+.faq-item {
+    margin-bottom: 25px;
+}
+
+.faq-item h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.college-info {
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    margin: 30px;
+}
+
+.college-info h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.college-info h2 i {
+    font-size: 30px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 0;
+    border-bottom: 1px solid #ddd;
+
+    font-size: 20px;
+}
+
+.info-row span:last-child {
+    text-align: right;
+    max-width: 55%;
+}
+
+.top-alumni {
+    background: white;
+    padding: 30px;
+    margin: 30px;
+    border: 1px solid #ddd;
+}
+
+.top-alumni h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.top-alumni h2 i {
+    font-size: 18px;
+}
+
+.top-alumni ol {
+    padding-left: 35px;
+}
+
+.top-alumni ol li {
+    font-size: 18px;
+    margin-bottom: 18px;
+    line-height: 1.6;
+    color: #222;
+}
+
+.programme-section {
+    background: white;
+    padding: 30px;
+    margin: 30px;
+    border: 1px solid #ddd;
+}
+
+.programme-section h3 {
+    font-size: 28px;
+    margin: 30px 0 20px;
+    font-weight: 700;
+}
+
+.programme-list {
+    padding-left: 28px;
+}
+
+.programme-list li {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+    color: #222;
+}
+
+.programme-list li i {
+    font-style: italic;
+}
+
+.recruiters-section {
+    background: white;
+    padding: 30px;
+    margin: 30px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.recruiters-section h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.recruiters-section h2 i {
+    font-size: 28px;
+}
+
+.recruiters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+.company-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 6px;
+
+    height: 130px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+.company-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.company-card img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+
+/* footer css */
+
+.footer {
+    background: #2f3133;
+    color: white;
+    margin-top: 50px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 40px;
+
+    padding: 50px 35px;
+}
+
+.footer-column h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.footer-column a {
+    display: block;
+    color: #ddd;
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.footer-column a:hover {
+    color: white;
+    transform: translateX(4px);
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.social-icons i {
+    width: 40px;
+    height: 40px;
+    background: #3b5998;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    transform: scale(1.1);
+}
+
+.contact-info {
+    margin: 20px 0;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.contact-info span {
+    display: block;
+    margin-bottom: 8px;
+    color: #ddd;
+}
+
+.playstore {
+    width: 180px;
+    margin-top: 15px;
+}
+
+.footer-links-section {
+    padding: 0 35px 35px;
+}
+
+.footer-links-section h2 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.footer-links-section p {
+    color: #ddd;
+    line-height: 2;
+    font-size: 15px;
+}
+
+.copyright {
+    background: #252729;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+
+@media(max-width:900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .search-box {
+        width: 90%;
+    }
+
+    .overlay {
+        padding: 25px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-text h1 {
+        font-size: 18px;
+    }
+
+    .tabs {
+        padding: 0 20px;
+    }
+
+    .about-faq-section {
+        grid-template-columns: 1fr;
+    }
+
+    .about-box h2,
+    .faq-box h2 {
+        font-size: 24px;
+    }
+
+    .about-box p,
+    .faq-item p {
+        font-size: 16px;
+    }
+
+    .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .info-row span:last-child {
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .college-info h2 {
+        font-size: 28px;
+    }
+
+    .top-alumni h2 {
+        font-size: 28px;
+    }
+
+    .top-alumni ol li {
+        font-size: 18px;
+    }
+
+    .programme-section {
+        padding: 20px;
+    }
+
+    .programme-section h3 {
+        font-size: 22px;
+    }
+
+    .programme-list li {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .recruiters-section {
+        padding: 20px;
+    }
+
+    .recruiters-section h2 {
+        font-size: 26px;
+    }
+
+    .company-card {
+        height: 110px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-column h3 {
+        font-size: 20px;
+    }
+
+    .footer-links-section h2 {
+        font-size: 24px;
+    }
+}
